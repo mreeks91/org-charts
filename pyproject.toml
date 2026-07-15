@@ -1,0 +1,22 @@
+[project]
+name = "org-charts"
+version = "0.1.0"
+description = "Extract reporting-hierarchy JSON from org chart images via a vision LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.6",
+]
+
+[project.scripts]
+org-charts = "org_charts.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["org_charts*"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["libs/openai-chat-client/src"]

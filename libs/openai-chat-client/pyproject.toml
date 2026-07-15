@@ -1,0 +1,15 @@
+[project]
+name = "openai-chat-client"
+version = "0.1.0"
+description = "Reusable Azure/OpenAI chat client with optional image input support"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
